@@ -48,6 +48,7 @@ A curated list of **code-execution sandboxing solutions for AI/LLM agents**.
 - [AI Agent Sandbox](https://agentsandbox.net/) - Run agents in-browser with Pyodide.
 - [Browser Use Sandboxes](https://docs.browser-use.com/customize/sandbox/quickstart) - Production browser automation.
 - [ComputeSDK](https://www.computesdk.com/) - Universal API across multiple cloud providers with automatic provider detection.
+- [Sandcovery](https://www.sandcovery.com/sandbox-router) - Sandbox router and SDK over 133 providers (111 proven), with price, start time or uptime routing and fallback.
 - [VibeKit](https://docs.vibekit.sh/) - SDK supporting E2B, Daytona, Modal, and other providers.
 
 ## Contributing
